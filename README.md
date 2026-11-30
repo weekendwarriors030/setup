@@ -187,7 +187,8 @@ Set the env values:
 cp .env.example .env
 # Add PATs to .env (ADO_PAT=... and GH_PAT=...). Never commit .env.
 export $(cat .env)
-echo $ABC
+echo $PROJ
+# >>> azure-to-devops
 ```
 
 This will set your PAT values correctly to run gh ado2gh.
