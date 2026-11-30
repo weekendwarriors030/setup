@@ -193,13 +193,12 @@ echo $ABC
 This will set your PAT values correctly to run gh ado2gh.
 
 ```bash
-ORG=weekendwarriors030
 REPO=test1
 gh ado2gh migrate-repo \
   --ado-org $ORG \
   --github-org $ORG \
   --ado-repo $REPO \
-  --github-repo $REPO \
+  --github-repo $REPO"-copy" \
   --ado-team-project $REPO
 ```
 
