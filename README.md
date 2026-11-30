@@ -202,6 +202,22 @@ gh ado2gh migrate-repo \
   --github-repo $REPO"-copy" \
   --ado-team-project $REPO
 ```
+output
+```
+
+[2026-11-30 11:08:44] [INFO] You are running an up-to-date version of the ado2gh CLI [v1.36.0]
+[2026-11-30 11:08:44] [INFO] ADO ORG: vassallo-org
+[2026-11-30 11:08:44] [INFO] ADO TEAM PROJECT: azure-to-github
+[2026-11-30 11:08:44] [INFO] ADO REPO: is_odd
+[2026-11-30 11:08:44] [INFO] GITHUB ORG: weekendwarriors030
+[2026-11-30 11:08:44] [INFO] GITHUB REPO: is_odd-ado-copy
+[2026-11-30 11:08:44] [INFO] Migrating Repo...
+[2026-11-30 11:08:47] [INFO] Migration in progress (ID: RM_kgDaACQ3NDFmY2U1Zi02ZGZlLTRiM2YtYjgzZC1kYjUyNzQ5ZjYxN2Y). State: PENDING_VALIDATION. Waiting 60 seconds...
+[2026-11-30 11:09:47] [INFO] Migration in progress (ID: RM_kgDaACQ3NDFmY2U1Zi02ZGZlLTRiM2YtYjgzZC1kYjUyNzQ5ZjYxN2Y). State: IN_PROGRESS. Waiting 60 seconds...
+[2026-11-30 11:10:48] [INFO] Migration in progress (ID: RM_kgDaACQ3NDFmY2U1Zi02ZGZlLTRiM2YtYjgzZC1kYjUyNzQ5ZjYxN2Y). State: IN_PROGRESS. Waiting 60 seconds...
+[2026-11-30 11:11:48] [INFO] Migration completed (ID: RM_kgDaACQ3NDFmY2U1Zi02ZGZlLTRiM2YtYjgzZC1kYjUyNzQ5ZjYxN2Y)! State: SUCCEEDED
+[2026-11-30 11:11:48] [INFO] Migration log available at https://objects-origin.githubusercontent.com/octoshiftmigrationlogs/weekendwarriors030/is_odd-ado-copy-741fce5f-6dfe-4b3f-b83d-db52749f617f-logs.txt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=***%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T101058Z&X-Amz-Expires=432000&X-Amz-Signature=23aae34393fadb60d23cfbdb6f627f900e226a59de51f629d1627a466db1d253&X-Amz-SignedHeaders=host or by running `gh ado2gh download-logs --github-org weekendwarriors030 --github-repo is_odd-ado-copy`
+```
 
 ## Other migration tools
 
