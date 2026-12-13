@@ -224,6 +224,16 @@ output
 ADO2GH is just one of many.
 Most require a PAT, so once you can run ADO2GH, you can likely run the other commands as well.
 
+## installing az-cli
+Install az, azd and az devops
+```
+curl -fsSL 'https://azurecliprod.blob.core.windows.net/$root/deb_install.sh' | sudo bash
+az devops extension enable
+
+# azd is different from az devops
+curl -fsSL https://aka.ms/install-azd.sh | sudo bash
+```
+
 ## Security notes
 
 - Do not paste PATs into chats, prompts or commits
